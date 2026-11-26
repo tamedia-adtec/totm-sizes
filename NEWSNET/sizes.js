@@ -129,11 +129,12 @@ module.exports = {
         }
     },
 
+    // DASB-6434 320x481 (mobile) and 994x501 (desktop) are not wanted in the comments either, 994x501 still came through on the tablet app
     'inside-full-comment': {
         extends: 'inside-full',
         blockedSizes: {
-            dfp: [[320,481], [320, 480],[960,800],[828,910]],
-            appnexus: [[320,481], [320, 480] ,[960,800],[828,910]]
+            dfp: [[320,481], [994, 501], [320, 480],[960,800],[828,910]],
+            appnexus: [[320,481], [994, 501], [320, 480] ,[960,800],[828,910]]
         }
     },
 }
