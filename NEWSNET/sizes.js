@@ -29,6 +29,21 @@ module.exports = {
         }
     },
 
+    // DASB-6537 app slot limited to a max height of 160px, the forced sizes of inside-full are cleared
+    // TOTM adds 1x1 and fluid to the GAM request anyway
+    'inside-full-app': {
+        overwrites: 'inside-full',
+        sizes: {
+            dfp: [[320, 160], [320, 155], [320, 64], [320, 50]],
+            appnexus: [[320, 160], [320, 155], [320, 64], [320, 50]]
+        },
+        forcedSizes: {
+            all: [],
+            mobile: [],
+            desktop: []
+        }
+    },
+
     'inside-full-pos1': {
         extends: 'inside-full',
         options: {
